@@ -41,7 +41,7 @@ I'm a **Computer Science graduate** working toward becoming an **AI engineer**. 
 
 | Project | What it does | Tech |
 | :-- | :-- | :-- |
-| 🚗 **Car fuel efficiency prediction** *(coming soon)* | Linear regression and gradient descent built from scratch, checked against scikit-learn | Python · NumPy · scikit-learn |
+| 🚗 [**Car fuel efficiency prediction**](https://github.com/AliKabalann/auto-mpg-linear-regression) | Linear regression and gradient descent built from scratch in NumPy; matches scikit-learn exactly (RMSE 4.89 mpg) | Python · NumPy · scikit-learn |
 
 ## 🗺️ Learning roadmap
 
