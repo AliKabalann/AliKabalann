@@ -22,6 +22,12 @@ I'm a **Computer Science graduate** working toward becoming an **AI engineer**. 
 - 🎓 **Youbee AI Engineer program**
 - 📚 **Machine Learning Specialization** by Andrew Ng (Stanford Online / DeepLearning.AI)
 
+## 🏅 Certifications
+
+| Certificate | Issued by | Date |
+| :-- | :-- | :-- |
+| [Supervised Machine Learning: Regression and Classification](https://www.coursera.org/account/accomplishments/verify/D72XWBA2NKUJ) | DeepLearning.AI · Stanford Online (Andrew Ng) | Dec 2026 |
+
 ## 🛠️ Tech stack
 
 <p>
